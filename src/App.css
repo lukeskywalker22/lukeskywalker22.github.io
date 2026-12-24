@@ -1,3 +1,8 @@
+:root {
+  --muted-orange-outline: rgba(205, 133, 89, 0.62);
+  --muted-orange-outline-hover: rgba(180, 151, 135, 0.72);
+}
+
 .App {
   text-align: start;
   align-items: center;
@@ -50,30 +55,31 @@ h1, h2, h3, h4, h5, h6 {
 
 .navlinks a:hover {
   color: #FF8C42;
+  outline: 2px solid var(--muted-orange-outline-hover);
+  outline-offset: 0;
   background: linear-gradient(135deg,
-    rgba(41, 46, 66, 0.9) 0%,
-    rgba(70, 55, 42, 0.9) 100%
+    rgba(45, 53, 75, 0.94) 0%,
+    rgba(53, 61, 81, 0.94) 100%
   );
   transform: translateY(-2px);
 }
 
 .navlinks a.active {
   background: linear-gradient(135deg,
-    rgba(255, 140, 66, 0.15) 0%,
-    rgba(255, 60, 130, 0.15) 100%
+    rgba(48, 56, 78, 0.94) 0%,
+    rgba(42, 54, 73, 0.94) 100%
   );
   color: #FF8C42;
-  border-top: 2px solid rgba(255, 140, 66, 0.3);
-  border-left: 2px solid rgba(255, 140, 66, 0.3);
-  border-right: 2px solid rgba(255, 140, 66, 0.3);
-  border: 2px solid rgba(255, 140, 66, 0.3);
+  border: 2px solid var(--muted-orange-outline);
 }
 
 .navlinks a.active:hover {
   color: #56ebff;
+  border-color: var(--muted-orange-outline-hover);
+  outline: none;
   background: linear-gradient(135deg,
-    rgba(255, 140, 66, 0.2) 0%,
-    rgba(255, 60, 130, 0.2) 100%
+    rgba(53, 61, 83, 0.97) 0%,
+    rgba(45, 57, 76, 0.97) 100%
   );
 }
 
@@ -95,10 +101,12 @@ h1, h2, h3, h4, h5, h6 {
 .contactbutton {
   text-decoration: none;
   background: linear-gradient(135deg,
-    rgba(255, 140, 66, 0.15) 0%,
-    rgba(255, 60, 130, 0.15) 100%
+    rgba(48, 56, 78, 0.9) 0%,
+    rgba(42, 54, 73, 0.9) 100%
   );
   border: 0px;
+  outline: 2px solid transparent;
+  outline-offset: 0;
   font-size: 1.2em;
   color: #e1e2ef;
   border-top-left-radius: 12.5px;
@@ -118,9 +126,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .contactbutton:hover {
-color: #FF8C42;
-transform: translateY(-2px);
-box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: #FF8C42;
+  outline-color: var(--muted-orange-outline-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 /* Body text */
@@ -143,14 +152,16 @@ body::before {
 
 .navbar {
   background: linear-gradient(90deg, 
-    rgba(41, 46, 66, 0.95) 0%,
-    rgba(70, 55, 42, 0.95) 100%
+    rgba(45, 52, 73, 0.72) 0%,
+    rgba(51, 58, 77, 0.72) 100%
   );
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
   padding: 1em 0 2em 0;
   position: sticky;
   top: 0;
   z-index: 1000;
-  border-bottom: 2px solid rgba(255, 140, 66, 0.3);
+  border-bottom: 2px solid var(--muted-orange-outline);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
 }
 
@@ -175,7 +186,13 @@ body::before {
   flex-direction: column;
   cursor: pointer;
   padding: 15px;
-  
+  outline: 2px solid transparent;
+  outline-offset: 0;
+  border-radius: 8px;
+}
+
+.hamburger:hover {
+  outline-color: var(--muted-orange-outline-hover);
 }
 
 .hamburger span {
