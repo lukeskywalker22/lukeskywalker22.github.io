@@ -12,8 +12,7 @@ import ewbarker from "../assets/competitions/ewbarker.jpg";
 import sil from "../assets/competitions/sil.png";
 import nyjc from "../assets/profile/nyjc.png";
 
-import ScrollAnimation from "react-animate-on-scroll";
-import "animate.css";
+import ScrollReveal from "../components/ScrollReveal";
 
 const Achievements = () => {
   return (
@@ -21,16 +20,18 @@ const Achievements = () => {
       <div className="titleBar">
         <div>
           <h1 className="sectionheader">Achievements</h1>
-          <p style={{ fontSize: 20, color: "white" }}>
+          <p style={{ fontSize: 20, color: "white", marginLeft: 10 }}>
             Awards I've won and competitions I've participated in
           </p>
         </div>
       </div>
 
       <div className="main achievementsbg">
-        <h1 className="sectionheader">Science Research</h1>
+        <ScrollReveal once>
+          <h1 className="sectionheader">Science Research</h1>
+        </ScrollReveal>
 
-        <ScrollAnimation animateIn="fadeInRight" animateOnce>
+        <ScrollReveal once>
           <div className="horizontalSection">
             <div className="card">
               <h2 className="card-title">NTU Nanyang Research Programme</h2>
@@ -62,28 +63,30 @@ const Achievements = () => {
               <h2 className="card-title">2022</h2>
             </div>
           </div>
-        </ScrollAnimation>
+        </ScrollReveal>
 
-        <h1 className="sectionheader">Competitions</h1>
+        <ScrollReveal once>
+          <h1 className="sectionheader">Competitions</h1>
+        </ScrollReveal>
 
-        <ScrollAnimation animateIn="fadeInRight" animateOnce>
+        <ScrollReveal once>
           <div className="horizontalSection">
             <div className="card">
               <h2 className="card-title">E.W. Barker Challenge</h2>
-              <img src={ewbarker} width={175} className="logo" />
+              <img src={ewbarker} width={175} className="logo" alt="" />
               <h3 className="card-subtitle">Champion</h3>
               <h2 className="card-title">2025</h2>
             </div>
             <div className="card">
               <h2 className="card-title">Singapore Informatics League</h2>
-              <img src={sil} width={145} className="logo" />
+              <img src={sil} width={145} className="logo" alt="" />
               <h3 className="card-subtitle">Bronze</h3>
               <h2 className="card-title">2025</h2>
             </div>
           </div>
-        </ScrollAnimation>
+        </ScrollReveal>
 
-        <ScrollAnimation animateIn="fadeInRight" animateOnce>
+        <ScrollReveal once>
           <div className="horizontalSection">
             <div className="card">
               <h2 className="card-title">Singapore Physics League</h2>
@@ -115,9 +118,9 @@ const Achievements = () => {
               <h3 className="card-subtitle">2024: Distinction</h3>
             </div>
           </div>
-        </ScrollAnimation>
+        </ScrollReveal>
 
-        <ScrollAnimation animateIn="fadeInRight" animateOnce>
+        <ScrollReveal once>
           <div className="horizontalSection">
             <div className="card">
               <h2 className="card-title">National Olympiad in Informatics</h2>
@@ -142,9 +145,9 @@ const Achievements = () => {
               <h2 className="card-title">2023</h2>
             </div>
           </div>
-        </ScrollAnimation>
+        </ScrollReveal>
 
-        <ScrollAnimation animateIn="fadeInRight" animateOnce>
+        <ScrollReveal once>
           <div className="horizontalSection">
             <div className="card">
               <h2 className="card-title">Singapore Vex Robotics Competition</h2>
@@ -153,11 +156,13 @@ const Achievements = () => {
               <h2 className="card-title">2022</h2>
             </div>
           </div>
-        </ScrollAnimation>
+        </ScrollReveal>
 
-        <h1 className="sectionheader">Other awards</h1>
+        <ScrollReveal once>
+          <h1 className="sectionheader">Other awards</h1>
+        </ScrollReveal>
 
-        <ScrollAnimation animateIn="fadeInRight">
+        <ScrollReveal>
           <div className="horizontalSection">
             <div className="card">
               <h2 className="card-title">MOE Edusave Merit award</h2>
@@ -188,7 +193,7 @@ const Achievements = () => {
               <h3 className="card-subtitle">Awarded under CCA-SIG Council</h3>
             </div>
           </div>
-        </ScrollAnimation>
+        </ScrollReveal>
       </div>
     </>
   );

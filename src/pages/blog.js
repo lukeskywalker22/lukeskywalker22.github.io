@@ -19,7 +19,7 @@ const Blog = () => {
       <div className="titleBar">
         <div>
           <h1 className="sectionheader">Achievements</h1>
-          <p style={{ fontSize: 20, color: "white" }}>
+          <p style={{ fontSize: 20, color: "white", marginLeft: 10 }}>
             My recent activities (from my LinkedIn page!)
           </p>
         </div>
